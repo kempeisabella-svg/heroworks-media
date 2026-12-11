@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag är sämst.”",
+ "vandning1": "Det handlar oftast inte om vad barnet kan.",
+ "vandning2": "Det är en känsla som blivit för stor.",
+ "losning1": "Heroworks gör läxan till ett lugnt spel.",
+ "losning2": "Små steg som går att klara.",
+ "shot": {
+  "src": "ai_bakifran_03.jpg",
+  "pos": "40% 40%"
+ }
+}

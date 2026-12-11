@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag orkar inte.”",
+ "vandning1": "Det handlar oftast inte om vilja.",
+ "vandning2": "Hela läxan känns för tung just nu.",
+ "losning1": "Heroworks gör läxan till små steg.",
+ "losning2": "Ett åt gången.",
+ "shot": {
+  "src": "ai_lugn_01.jpg",
+  "pos": "50% 50%"
+ }
+}

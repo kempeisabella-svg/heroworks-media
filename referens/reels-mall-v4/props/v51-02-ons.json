@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Alla andra är snabbare.”",
+ "vandning1": "Det handlar oftast inte om fart.",
+ "vandning2": "Det handlar om att få känna att man hänger med.",
+ "losning1": "I Heroworks går barnet i sin egen takt.",
+ "losning2": "Ett litet steg i taget.",
+ "shot": {
+  "src": "ai_kok_09.jpg",
+  "pos": "50% 45%"
+ }
+}

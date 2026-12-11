@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag är dålig på matte.”",
+ "vandning1": "Det är inte oförmåga.",
+ "vandning2": "Det känns överväldigande.",
+ "losning1": "Heroworks gör läxan till ett lugnt spel.",
+ "losning2": "Ett litet steg i taget.",
+ "shot": {
+  "src": "ai_bakifran_01.jpg",
+  "pos": "50% 45%"
+ }
+}

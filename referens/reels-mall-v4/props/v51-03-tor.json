@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag förstår inte.”",
+ "vandning1": "Det betyder oftast",
+ "vandning2": "att steget är för stort.",
+ "losning1": "Heroworks gör steget mindre,",
+ "losning2": "tills barnet hänger med.",
+ "shot": {
+  "src": "ai_kok_02.jpg",
+  "pos": "50% 45%"
+ }
+}

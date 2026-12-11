@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag gör den sen.”",
+ "vandning1": "Det är inte lathet.",
+ "vandning2": "Första uppgiften känns för stor.",
+ "losning1": "Heroworks delar läxan i små steg.",
+ "losning2": "Ett i taget.",
+ "shot": {
+  "src": "ai_klocka_1715_kok_1.jpg",
+  "pos": "50% 40%"
+ }
+}

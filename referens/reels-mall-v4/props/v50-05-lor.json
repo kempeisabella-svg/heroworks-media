@@ -1,0 +1,12 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag kan inte.”",
+ "vandning1": "Det betyder oftast",
+ "vandning2": "”Jag vet inte var jag ska börja.”",
+ "losning1": "Heroworks delar läxan",
+ "losning2": "i små steg. Ett i taget.",
+ "shot": {
+  "src": "ai_friktion_01.jpg",
+  "pos": "50% 50%"
+ }
+}
