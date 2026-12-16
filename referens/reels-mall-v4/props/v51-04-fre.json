@@ -1,12 +1,13 @@
 {
- "krok1": "När ett barn säger",
- "krok2": "”Jag är dålig på matte.”",
- "vandning1": "Det är inte oförmåga.",
- "vandning2": "Det känns överväldigande.",
- "losning1": "Heroworks gör läxan till ett lugnt spel.",
- "losning2": "Ett litet steg i taget.",
+ "krok1": "Fredag 17:10.",
+ "krok2": "Alla vill ha helg.",
+ "vandning1": "Orken räcker inte",
+ "vandning2": "till hela läxan.",
+ "losning1": "Heroworks delar den",
+ "losning2": "i små steg. Ett i taget.",
  "shot": {
   "src": "ai_bakifran_01.jpg",
   "pos": "50% 45%"
- }
+ },
+ "delningsskal": "Fredagens sista ork. Skickas till partnern: det här är vi."
 }

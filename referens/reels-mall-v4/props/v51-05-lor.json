@@ -5,5 +5,9 @@
  "vandning2": "tar orken slut före läxan.",
  "losning1": "Heroworks ger ett litet",
  "losning2": "steg att börja med.",
- "shot": {"src": "ai_laxblad_kvallsljus_1.jpg", "pos": "50% 45%"}
+ "shot": {
+  "src": "ai_laxblad_kvallsljus_1.jpg",
+  "pos": "50% 45%"
+ },
+ "delningsskal": "Lördagseftermiddagen när orken tagit slut före läxan. Skickas till partnern: det här är vi."
 }
