@@ -1,0 +1,13 @@
+{
+ "krok1": "Juldagen 16:30.",
+ "krok2": "Bladet ligger under granen.",
+ "vandning1": "Inte glömt.",
+ "vandning2": "Bara lov.",
+ "losning1": "Heroworks är redo när",
+ "losning2": "lovet är slut.",
+ "shot": {
+  "src": "ai_laxblad_kvallsljus_1.jpg",
+  "pos": "50% 45%"
+ },
+ "delningsskal": "Igenkänning med humor: läxbladet gömt bland julklapparna. Skickas till partnern: det här är vi."
+}

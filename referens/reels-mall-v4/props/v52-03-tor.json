@@ -1,0 +1,13 @@
+{
+ "krok1": "Julafton 15:00.",
+ "krok2": "Ingen tänker på läxan.",
+ "vandning1": "Det är okej.",
+ "vandning2": "Den väntar till efter jul.",
+ "losning1": "Heroworks finns då.",
+ "losning2": "Ett steg i taget.",
+ "shot": {
+  "src": "ai_lugn_01.jpg",
+  "pos": "50% 50%"
+ },
+ "delningsskal": "Igenkänning och lättnad: ingen läxa på julafton. Skickas till partnern som en lugn julhälsning."
+}

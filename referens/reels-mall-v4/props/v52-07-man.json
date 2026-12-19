@@ -1,0 +1,13 @@
+{
+ "krok1": "Måndag 17:15.",
+ "krok2": "Matteboken är stängd.",
+ "vandning1": "Det är inte motstånd.",
+ "vandning2": "Starten känns stor.",
+ "losning1": "Heroworks gör starten",
+ "losning2": "liten. Ett steg i taget.",
+ "shot": {
+  "src": "ai_hander_01.jpg",
+  "pos": "50% 50%"
+ },
+ "delningsskal": "Igenkänning: den stängda boken. Skickas till partnern: det här är vi."
+}

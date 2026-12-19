@@ -1,0 +1,13 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag vet inte var jag börjar.”",
+ "vandning1": "Oftast ligger första steget",
+ "vandning2": "för långt bort.",
+ "losning1": "Heroworks visar bara",
+ "losning2": "det första steget.",
+ "shot": {
+  "src": "ai_friktion_05.jpg",
+  "pos": "50% 50%"
+ },
+ "delningsskal": "Igenkänning: barnet som inte vet var det ska börja. Skickas till en vän: det här är vi."
+}

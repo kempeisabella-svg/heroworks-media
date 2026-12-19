@@ -1,0 +1,13 @@
+{
+ "krok1": "Söndag 17:30.",
+ "krok2": "Skolväskan står i hallen.",
+ "vandning1": "Lovet är nästan slut.",
+ "vandning2": "Läxan har inte rört sig.",
+ "losning1": "Heroworks gör den",
+ "losning2": "till ett lugnt spel.",
+ "shot": {
+  "src": "ai_friktion_10.jpg",
+  "pos": "50% 50%"
+ },
+ "delningsskal": "Igenkänning: söndagen före skolstart, väskan i hallen. Skickas till partnern: det här är vi."
+}

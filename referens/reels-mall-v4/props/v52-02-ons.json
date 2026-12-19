@@ -1,0 +1,13 @@
+{
+ "krok1": "När ett barn säger",
+ "krok2": "”Jag gör den efter jul.”",
+ "vandning1": "Det är inte lathet.",
+ "vandning2": "Läxan känns för stor.",
+ "losning1": "Heroworks delar den",
+ "losning2": "i små steg.",
+ "shot": {
+  "src": "ai_bakifran_03.jpg",
+  "pos": "50% 50%"
+ },
+ "delningsskal": "Igenkänning: barnets uppskov inför lovet. Skickas till en vän med skolbarn: precis så sa vår."
+}

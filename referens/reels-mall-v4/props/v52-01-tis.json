@@ -1,0 +1,13 @@
+{
+ "krok1": "Tisdag 17:20.",
+ "krok2": "Lovläxan ligger kvar.",
+ "vandning1": "Lovet har börjat.",
+ "vandning2": "Läxan följde med.",
+ "losning1": "Heroworks gör den till",
+ "losning2": "ett lugnt spel.",
+ "shot": {
+  "src": "ai_kok_04.jpg",
+  "pos": "50% 45%"
+ },
+ "delningsskal": "Igenkänning: lovläxan som följer med genom hela lovet. Skickas till partnern: det här är vi."
+}
